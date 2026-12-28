@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "cpvptweaks",
+  "version": "1.0.1",
+  "name": "C-PVP Tweaks",
+  "description": "C-PVP Tweaks by BottMC_YT",
+  "authors": [
+    "BottMC_YT"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.bottmc.pearlsize.PearlSize",
+      "com.bottmc.itemsize.ItemSize"
+    ]
+  },
+  "mixins": [
+    "pearlsize.mixins.json",
+    "itemsize.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "~26.2",
+    "fabricloader": ">=0.19.3",
+    "fabric-api": "*",
+    "java": ">=25"
+  }
+}
