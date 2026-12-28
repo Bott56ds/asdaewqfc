@@ -1,5 +1,6 @@
 plugins {
-    id 'fabric-loom' version '1.17.21'
+    // Minecraft 26.1+ is unobfuscated. Use Loom's non-remapping plugin.
+    id 'net.fabricmc.fabric-loom' version '1.17.21'
 }
 
 version = project.mod_version
@@ -15,12 +16,11 @@ repositories {
 }
 
 dependencies {
+    // Minecraft 26.1+ already ships with Mojang class names, so no mappings dependency is needed.
     minecraft "com.mojang:minecraft:${project.minecraft_version}"
-    mappings loom.officialMojangMappings()
-    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    implementation "net.fabricmc:fabric-loader:${project.loader_version}"
 
-    // The new shared screen calls the public settings fields/save methods
-    // provided by the two uploaded Minecraft 26.2 client mods.
+    // The unified screen uses the original mods' public settings fields and save methods.
     implementation files('libs/pearlsize-1.0.0.jar', 'libs/itemsize-1.0.0.jar')
 }
 

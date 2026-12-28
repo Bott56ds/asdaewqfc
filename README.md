@@ -38,7 +38,7 @@ the original resizing and rendering mixins from the uploaded JARs.
 
 ## Build locally
 
-Requires Java 25, Gradle 9.5.1, and Python 3. Run:
+Requires Java 25, Gradle 9.5.1, and Python 3. Minecraft 26.2 is unobfuscated, so this project uses the non-remapping `net.fabricmc.fabric-loom` plugin and does not request Mojang mappings. Run:
 
 ```bash
 gradle --no-daemon compileJava
